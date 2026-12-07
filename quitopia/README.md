@@ -27,3 +27,6 @@
 - three.js로 만든 3D 오브젝트, Web Audio로 만든 효과음
 - 금속 질감: 직접 만든 헤어라인 스테인리스 텍스처 + cgbookcase Scratched Gold 01 노멀맵(CC0)의 잔긁힘
 - 파일 하나(`index.html`)로 돌아가는 정적 사이트
+
+## 개발일지
+- 날짜별로 만든 것·바꾼 것·결정한 것: [DEVLOG.md](DEVLOG.md)
