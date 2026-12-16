@@ -1,7 +1,7 @@
 # QUITOPIA 개발일지
 
 > 집에 가고 싶은 사람들을 위한 두드리기 감정분출 사이트
-> 사이트: https://quitopia-ssodam.vercel.app · 코드: github.com/ssoodam/personal-projects (`quitopia/` 폴더)
+> 사이트: https://quitopia.vercel.app · 코드: github.com/ssoodam/personal-projects (`quitopia/` 폴더)
 > 역할: 기획·디자인 디 / 구현 Claude
 
 ## 쓰는 법
@@ -68,7 +68,7 @@
 
 **배포**
 - 깃허브 두 번째 계정 ssoodam에 `personal-projects`('개인 제작') 저장소를 만들고 `quitopia/` 폴더로 올림. 작업물마다 폴더 + README.
-- Vercel 연결 → **https://quitopia-ssodam.vercel.app** 공개. 이후 올릴 때마다 자동 배포.
+- Vercel 연결 → **https://quitopia.vercel.app** 공개. 이후 올릴 때마다 자동 배포.
 - 배포 직후 아래 띠 글자가 멈췄다 사라지는 버그 → 바로 수정.
 - 대학과제 저장소 3개를 어떻게 묶을지는 아직 결정 안 함(추천: 태그로 묶기).
 
