@@ -20,6 +20,8 @@
 - **PR**: 제목에도 같은 머리말을 붙이고, 해당 프로젝트 라벨을 달아요. 한 PR에는 한 프로젝트만 담아요.
 - **브랜치**: 세션마다 이름이 자동으로 정해지므로, 프로젝트 구분은 커밋·PR 머리말과 라벨로 해요.
 - **배포**: Vercel 프로젝트를 프로젝트마다 따로 만들고, Root Directory를 해당 폴더로 지정해요.
+  - 각 폴더에 `vercel.json`을 두고 `"ignoreCommand": "git diff --quiet HEAD^ HEAD ./"`를 넣어, 그 폴더가 바뀐 커밋에서만 다시 배포되게 해요(다른 프로젝트를 올려도 서로 재배포되지 않게).
+  - 현재 배포: QUITOPIA → Vercel 프로젝트 `quitopia`, 대표 주소 https://quitopia.vercel.app
 
 ## 개발일지
 
