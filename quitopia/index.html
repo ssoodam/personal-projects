@@ -22,8 +22,8 @@ addEventListener('DOMContentLoaded',function(){setTimeout(function(){var d=docum
 <meta property="og:site_name" content="QUITOPIA">
 <meta property="og:title" content="QUITOPIA · 집에 가고 싶다">
 <meta property="og:description" content="퇴근하고 싶은 사람들의 유토피아. 사물과 글자를 두드리고 부수며 푸는 퇴근 욕구.">
-<meta property="og:url" content="https://quitopia-ssodam.vercel.app/">
-<meta property="og:image" content="https://quitopia-ssodam.vercel.app/og.jpg?v=10">
+<meta property="og:url" content="https://quitopia.vercel.app/">
+<meta property="og:image" content="https://quitopia.vercel.app/og.jpg?v=10">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="소리 지르는 넥타이 마멋과 QUITOPIA 로고">
@@ -31,7 +31,7 @@ addEventListener('DOMContentLoaded',function(){setTimeout(function(){var d=docum
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="QUITOPIA · 집에 가고 싶다">
 <meta name="twitter:description" content="사물과 글자를 두드리고 부수며 푸는 퇴근 욕구.">
-<meta name="twitter:image" content="https://quitopia-ssodam.vercel.app/og.jpg?v=10">
+<meta name="twitter:image" content="https://quitopia.vercel.app/og.jpg?v=10">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2481,7 +2481,7 @@ async function clockoutCard(){try{await document.fonts.ready}catch(e){}const W=1
   const d=new Date(),wd_='일월화수목금토'[d.getDay()];x.font='600 30px '+DISP;x.fillStyle='#A4A7B5';x.fillText(d.getFullYear()+'.'+pad(d.getMonth()+1)+'.'+pad(d.getDate())+' ('+wd_+') · '+tStart.value+'–'+tEnd.value,W/2,1095);
   // 하단 브랜드
   x.font='800 54px '+EN;const q='QUIT',o='OPIA';const qw=x.measureText(q).width,ow=x.measureText(o).width;const sx=W/2-(qw+ow)/2;x.textAlign='left';x.fillStyle='#F6F9DC';x.fillText(q,sx,1225);x.lineWidth=2;x.strokeStyle='#F6F9DC';x.strokeText(o,sx+qw,1225);
-  x.textAlign='center';x.font='600 26px '+DISP;x.fillStyle='#A4A7B5';x.fillText('퇴근하고 싶은 사람들의 유토피아 · quitopia-ssodam.vercel.app',W/2,1275);
+  x.textAlign='center';x.font='600 26px '+DISP;x.fillStyle='#A4A7B5';x.fillText('퇴근하고 싶은 사람들의 유토피아 · quitopia.vercel.app',W/2,1275);
   try{grain(c,10)}catch(e){}return c}
 async function showReport(){const c=await clockoutCard();const url=c.toDataURL('image/png');const m=document.createElement('div');m.className='qt-card';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','오늘의 퇴근 리포트');
   m.innerHTML='<div class="in"><img alt="오늘의 퇴근 리포트 카드" src="'+url+'"><p class="q">오늘의 퇴근 리포트를 공유할까요?</p><div class="row"><button class="no" type="button">괜찮아요</button><button class="yes" type="button">공유하기</button></div></div>';document.body.appendChild(m);

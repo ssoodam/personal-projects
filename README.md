@@ -4,7 +4,7 @@
 
 | 폴더 | 내용 |
 | --- | --- |
-| [`quitopia/`](quitopia/) | QUITOPIA: 퇴근하고 싶은 마음을 사물·글자를 두드려 부수며 푸는 3D 웹사이트 · [사이트](https://quitopia-ssodam.vercel.app) · [개발일지](quitopia/DEVLOG.md) |
+| [`quitopia/`](quitopia/) | QUITOPIA: 퇴근하고 싶은 마음을 사물·글자를 두드려 부수며 푸는 3D 웹사이트 · [사이트](https://quitopia.vercel.app) · [개발일지](quitopia/DEVLOG.md) |
 | [`migyeol-0417/`](migyeol-0417/) | 미결 0417(가제): 모션트래킹으로 조작하는 웹 추리게임 · 기획 단계 · [개발일지](migyeol-0417/DEVLOG.md) |
 | [`bobunyang/`](bobunyang/) | 보부냥: 생각보따리를 지고 다니는 흰 고양이 캐릭터 브랜딩·피규어 프로젝트 · [개발일지](bobunyang/DEVLOG.md) |
 
@@ -13,4 +13,4 @@
 - **폴더**: 한 프로젝트의 파일은 전부 그 프로젝트 폴더 안에 둔다.
 - **커밋·PR**: 제목 맨 앞에 프로젝트 이름을 붙인다(`QUITOPIA:`, `미결 0417:`, `보부냥:`). 한 커밋, 한 PR에는 한 프로젝트만 담는다. 루트 공용 파일만 바꿀 때는 `저장소:`를 붙인다.
 - **라벨**: PR에 프로젝트 라벨(`QUITOPIA`, `미결 0417`, `보부냥`)을 달아 프로젝트별로 걸러 볼 수 있게 한다.
-- **배포**: 프로젝트마다 Vercel 프로젝트를 따로 만들고 Root Directory를 해당 폴더로 지정한다. Ignored Build Step(`git diff HEAD^ HEAD --quiet -- .`)을 넣어, 자기 폴더가 바뀐 커밋일 때만 배포되게 한다. 그래서 한 프로젝트를 고쳐도 다른 프로젝트 사이트는 다시 배포되지 않는다.
+- **배포**: 프로젝트마다 Vercel 프로젝트를 따로 만들고 Root Directory를 해당 폴더로 지정한다. 폴더마다 `vercel.json`으로 그 폴더가 바뀔 때만 다시 배포되게 한다.

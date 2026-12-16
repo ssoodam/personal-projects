@@ -20,13 +20,13 @@
 - **PR**: 제목에도 같은 머리말을 붙이고, 해당 프로젝트 라벨을 달아요. 한 PR에는 한 프로젝트만 담아요.
 - **브랜치**: 세션마다 이름이 자동으로 정해지므로, 프로젝트 구분은 커밋·PR 머리말과 라벨로 해요.
 - **배포**: Vercel 프로젝트를 프로젝트마다 따로 만들고, Root Directory를 해당 폴더로 지정해요.
+  - 각 폴더에 `vercel.json`을 두고 `"ignoreCommand": "git diff --quiet HEAD^ HEAD ./"`를 넣어, 그 폴더가 바뀐 커밋에서만 다시 배포되게 해요(다른 프로젝트를 올려도 서로 재배포되지 않게).
+  - 현재 배포: QUITOPIA → Vercel 프로젝트 `quitopia`, 대표 주소 https://quitopia.vercel.app
 
 ## 배포 분리 (프로젝트끼리 영향 없게)
 
 - Vercel 팀 `ssodam`에서 프로젝트 하나에 Vercel 프로젝트 하나를 써요. 지금 이 저장소에 연결된 건 `quitopia` 하나예요. `phou-prototype`은 다른 저장소(`ssoodam/phou-prototype`)라 상관없어요.
-- 이 저장소에 Vercel 프로젝트를 새로 연결할 때는 두 가지를 꼭 설정해요.
-  1. **Root Directory**: 해당 프로젝트 폴더(예: `migyeol-0417`)
-  2. **Ignored Build Step**: `git diff HEAD^ HEAD --quiet -- .` → 그 폴더가 바뀐 커밋일 때만 빌드하고, 다른 프로젝트 커밋은 건너뛰어요.
+- 새 프로젝트를 배포할 때는 Vercel 프로젝트를 새로 만들어 Root Directory를 그 폴더로 지정하고, 그 폴더에 `quitopia/vercel.json`과 같은 `vercel.json`(ignoreCommand)을 넣어요. 건너뛰기 설정은 대시보드가 아니라 이 파일 한 곳에서만 관리해요.
 - 사이트 파일은 그 프로젝트 폴더 안에만 둬요. 루트에 `vercel.json`이나 빌드 설정 파일을 두면 모든 프로젝트에 영향을 주니 만들지 않아요.
 - GitHub Pages는 저장소 하나에 사이트 하나라 분리가 안 되므로 쓰지 않아요.
 
