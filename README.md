@@ -4,7 +4,7 @@
 
 | 폴더 | 내용 |
 | --- | --- |
-| [`quitopia/`](quitopia/) | QUITOPIA: 퇴근하고 싶은 마음을 사물·글자를 두드려 부수며 푸는 3D 웹사이트 · [사이트](https://quitopia-ssodam.vercel.app) · [개발일지](quitopia/DEVLOG.md) |
+| [`quitopia/`](quitopia/) | QUITOPIA: 퇴근하고 싶은 마음을 사물·글자를 두드려 부수며 푸는 3D 웹사이트 · [사이트](https://quitopia.vercel.app) · [개발일지](quitopia/DEVLOG.md) |
 | [`migyeol-0417/`](migyeol-0417/) | 미결 0417(가제): 모션트래킹으로 조작하는 웹 추리게임 · 기획 단계 · [개발일지](migyeol-0417/DEVLOG.md) |
 | [`bobunyang/`](bobunyang/) | 보부냥: 생각보따리를 지고 다니는 흰 고양이 캐릭터 브랜딩·피규어 프로젝트 · [개발일지](bobunyang/DEVLOG.md) |
 
